@@ -1,0 +1,11 @@
+room_id,capacity,type
+R-101,60,Classroom
+R-102,60,Classroom
+R-103,50,Classroom
+R-104,50,Classroom
+R-201,45,Classroom
+R-202,40,Classroom
+R-203,40,Classroom
+Lab-1,55,Lab
+Lab-2,50,Lab
+Lab-3,40,Lab

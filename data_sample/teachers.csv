@@ -1,0 +1,16 @@
+teacher_id,available_days,preferred_time
+T1,,morning
+T2,,any
+T3,,morning
+T4,,any
+T5,"Mon,Tue",morning
+T6,,morning
+T7,,afternoon
+T8,,any
+T9,,morning
+T10,,any
+T11,,afternoon
+T12,"Wed,Thu",any
+T13,,morning
+T14,,afternoon
+T15,"Thu,Fri",any

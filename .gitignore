@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Generated output & backup data
+output/
+data_backup_before_pdf/
+
+# OS
+.DS_Store
+Thumbs.db

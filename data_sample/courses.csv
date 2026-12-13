@@ -1,0 +1,41 @@
+course_code,course_name,section,teacher,lectures_per_week,labs_per_week
+CS101,Programming Fundamentals,BSCS-1A,T1,2,1
+CS102,Intro to ICT,BSCS-1A,T2,1,1
+MT101,Calculus,BSCS-1A,T3,3,0
+PH101,Applied Physics,BSCS-1A,T4,2,0
+EN101,English Composition,BSCS-1A,T5,2,0
+CS101,Programming Fundamentals,BSCS-1B,T1,2,1
+CS102,Intro to ICT,BSCS-1B,T2,1,1
+MT101,Calculus,BSCS-1B,T3,3,0
+PH101,Applied Physics,BSCS-1B,T4,2,0
+EN101,English Composition,BSCS-1B,T5,2,0
+CS201,Data Structures,BSCS-3A,T6,2,1
+CS202,COAL,BSCS-3A,T7,2,1
+CS203,Discrete Structures,BSCS-3A,T8,2,0
+MT201,Linear Algebra,BSCS-3A,T4,2,0
+EN201,Communication Skills,BSCS-3A,T5,1,0
+CS201,Data Structures,BSCS-3B,T6,2,1
+CS202,COAL,BSCS-3B,T7,2,1
+CS203,Discrete Structures,BSCS-3B,T8,2,0
+MT201,Linear Algebra,BSCS-3B,T9,2,0
+EN201,Communication Skills,BSCS-3B,T5,1,0
+CS301,Artificial Intelligence,BSCS-5A,T10,2,1
+CS302,Computer Networks,BSCS-5A,T11,2,1
+CS303,Software Engineering,BSCS-5A,T12,2,0
+CS304,Theory of Automata,BSCS-5A,T8,2,0
+EN301,Technical Writing,BSCS-5A,T2,1,0
+CS301,Artificial Intelligence,BSCS-5B,T10,2,1
+CS302,Computer Networks,BSCS-5B,T11,2,1
+CS303,Software Engineering,BSCS-5B,T12,2,0
+CS304,Theory of Automata,BSCS-5B,T9,2,0
+EN301,Technical Writing,BSCS-5B,T9,1,0
+CS401,Machine Learning,BSCS-7A,T13,2,1
+CS402,Information Security,BSCS-7A,T14,2,1
+CS403,Parallel Computing,BSCS-7A,T15,2,0
+CS404,Professional Practices,BSCS-7A,T12,2,0
+CS498,Final Year Project I,BSCS-7A,T15,1,0
+CS401,Machine Learning,BSCS-7B,T13,2,1
+CS402,Information Security,BSCS-7B,T14,2,1
+CS403,Parallel Computing,BSCS-7B,T15,2,0
+CS404,Professional Practices,BSCS-7B,T15,2,0
+CS498,Final Year Project I,BSCS-7B,T15,1,0

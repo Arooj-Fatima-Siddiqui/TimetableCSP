@@ -1,0 +1,261 @@
+course_code,course_name,section,teacher,lectures_per_week,labs_per_week
+BA353,Entrepreneurship,BSCS-F23-A,Dr. Zeeshan Ahmad,2,0
+CS323,Big Data Analytics,BSCS-F23-A,Abdul Ghani,2,0
+CS323L,Big Data Analytics Lab,BSCS-F23-A,Abdul Ghani,0,1
+CS426,Parallel and Distributed Computing,BSCS-F23-A,Muhammad Kashif,2,0
+CS426L,Parallel and Distributed Computing Lab,BSCS-F23-A,Muhammad Kashif,0,1
+CS455,Deep Learning,BSCS-F23-A,Dr. Abdul Jabbar,2,0
+CS455L,Deep Learning Lab,BSCS-F23-A,Dr. Abdul Jabbar,0,1
+CS470,Professional Practices,BSCS-F23-A,Abdul Ghani,2,0
+CS492L,Final Year Project II Lab,BSCS-F23-A,FYP Supervisor (BSCS-F23-A),0,2
+MK101,Principles of Marketing,BSCS-F23-A,Farooq Khan,3,0
+BA353,Entrepreneurship,BSCS-F23-B,Dr. Zeeshan Ahmad,2,0
+CS323,Big Data Analytics,BSCS-F23-B,Abdul Ghani,2,0
+CS323L,Big Data Analytics Lab,BSCS-F23-B,Abdul Ghani,0,1
+CS426,Parallel and Distributed Computing,BSCS-F23-B,Muhammad Kashif,2,0
+CS426L,Parallel and Distributed Computing Lab,BSCS-F23-B,Muhammad Kashif,0,1
+CS455,Deep Learning,BSCS-F23-B,Dr. Abdul Jabbar,2,0
+CS455L,Deep Learning Lab,BSCS-F23-B,Dr. Abdul Jabbar,0,1
+CS470,Professional Practices,BSCS-F23-B,Babar Ahmad,2,0
+CS492L,Final Year Project II Lab,BSCS-F23-B,FYP Supervisor (BSCS-F23-B),0,2
+MK101,Principles of Marketing,BSCS-F23-B,Farooq Khan,3,0
+BA152,Introduction to Management,BSCS-F24-A,Farooq Khan,2,0
+CS281,Mobile Computing,BSCS-F24-A,Rashaf Jamil,2,0
+CS281L,Mobile Computing Lab,BSCS-F24-A,Rashaf Jamil,0,1
+CS325,Operating Systems,BSCS-F24-A,Mughees Ahmad,2,0
+CS325L,Operating Systems Lab,BSCS-F24-A,Mughees Ahmad,0,1
+CS332,Design & Analysis of Algorithms,BSCS-F24-A,Mam Mamoona,3,0
+CS344,Artificial Intelligence,BSCS-F24-A,Mam Atka,2,0
+CS344L,Artificial Intelligence Lab,BSCS-F24-A,Mam Atka,0,1
+MA201,Linear Algebra,BSCS-F24-A,Hafiz M. Usman,3,0
+BA152,Introduction to Management,BSCS-F24-B,Farooq Khan,2,0
+CS281,Mobile Computing,BSCS-F24-B,Rashaf Jamil,2,0
+CS281L,Mobile Computing Lab,BSCS-F24-B,Rashaf Jamil,0,1
+CS325,Operating Systems,BSCS-F24-B,Mughees Ahmad,2,0
+CS325L,Operating Systems Lab,BSCS-F24-B,Saqib Imran,0,1
+CS332,Design & Analysis of Algorithms,BSCS-F24-B,Mam Mamoona,3,0
+CS344,Artificial Intelligence,BSCS-F24-B,Abdul Qadeer,2,0
+CS344L,Artificial Intelligence Lab,BSCS-F24-B,Abdul Qadeer,0,1
+MA201,Linear Algebra,BSCS-F24-B,Dr. Asma Khalid,3,0
+CS216,Data Structures,BSCS-F25-A,Sir Asadullah,3,0
+CS216L,Data Structures Lab,BSCS-F25-A,Sir Asadullah,0,1
+CS226,Computer Organization & Assembly Language,BSCS-F25-A,Muhammad Fuzail,2,0
+CS226L,Computer Organization & Assembly Language Lab,BSCS-F25-A,Muhammad Fuzail,0,1
+CS284,Visual Programming,BSCS-F25-A,Muhammad Faisal,2,0
+CS284L,Visual Programming Lab,BSCS-F25-A,Muhammad Faisal,0,1
+HU124,Islamic Studies & Ethics,BSCS-F25-A,Zain ul Abidin,2,0
+MA110,Calculus and Analytical Geometry,BSCS-F25-A,Hafiz M. Usman,3,0
+MA301,Probability and Statistics,BSCS-F25-A,Dr. Ammara Omer,3,0
+CS216,Data Structures,BSCS-F25-B,Fatima Yousaf,3,0
+CS216L,Data Structures Lab,BSCS-F25-B,Fatima Yousaf,0,1
+CS226,Computer Organization & Assembly Language,BSCS-F25-B,Muhammad Fuzail,2,0
+CS226L,Computer Organization & Assembly Language Lab,BSCS-F25-B,Muhammad Fuzail,0,1
+CS284,Visual Programming,BSCS-F25-B,Muhammad Faisal,2,0
+CS284L,Visual Programming Lab,BSCS-F25-B,Muhammad Faisal,0,1
+HU124,Islamic Studies & Ethics,BSCS-F25-B,Zain ul Abidin,2,0
+MA110,Calculus and Analytical Geometry,BSCS-F25-B,Dr. Asma Khalid,3,0
+MA301,Probability and Statistics,BSCS-F25-B,Dr. Ammara Omer,3,0
+CS111,Programming Fundamentals,BSCS-F26-A,Sir Sanaullah,3,0
+CS111L,Programming Fundamentals Lab,BSCS-F26-A,Mam Mahnoor,0,1
+CS181,Applications of Information and Communication Technologies,BSCS-F26-A,Sir Asadullah,2,0
+CS181L,Applications of Information and Communication Technologies Lab,BSCS-F26-A,Sir Asadullah,0,1
+EL170,Functional English,BSCS-F26-A,Zafrah Khan,3,0
+FQ100,Fehm-e-Quran,BSCS-F26-A,Zain ul Abidin,3,0
+HU115,Pakistan Studies,BSCS-F26-A,Dr. Saima Bashir,2,0
+MA114,Foundational Mathematics,BSCS-F26-A,Aoun Muhammad,3,0
+PH111,Applied Physics,BSCS-F26-A,Munaza Ramzan,2,0
+PH111L,Applied Physics Lab,BSCS-F26-A,Munaza Ramzan,0,1
+CS111,Programming Fundamentals,BSCS-F26-B,Sir Sanaullah,3,0
+CS111L,Programming Fundamentals Lab,BSCS-F26-B,Muhammad Kashif,0,1
+CS181,Applications of Information and Communication Technologies,BSCS-F26-B,Mam Mamoona,2,0
+CS181L,Applications of Information and Communication Technologies Lab,BSCS-F26-B,Mam Mamoona,0,1
+EL170,Functional English,BSCS-F26-B,Sehrish Ali,3,0
+FQ100,Fehm-e-Quran,BSCS-F26-B,Muhammad Abbas,3,0
+HU115,Pakistan Studies,BSCS-F26-B,Dr. Saima Naz,2,0
+MA114,Foundational Mathematics,BSCS-F26-B,Aoun Muhammad,3,0
+PH111,Applied Physics,BSCS-F26-B,Fawad ul Haq,2,0
+PH111L,Applied Physics Lab,BSCS-F26-B,Fawad ul Haq,0,1
+CS215,Information Security,BSSE-F23,Syed Burhan,2,0
+CS215L,Information Security Lab,BSSE-F23,Syed Burhan,0,1
+CS426,Parallel and Distributed Computing,BSSE-F23,Mam Atka,2,0
+CS426L,Parallel and Distributed Computing Lab,BSSE-F23,Mam Atka,0,1
+HU115,Pakistan Studies,BSSE-F23,Dr. Saima Bashir,2,0
+SE425,Data Mining,BSSE-F23,Fazle Hannan,2,0
+SE425L,Data Mining Lab,BSSE-F23,Fazle Hannan,0,1
+SE442,Software Testing Strategies and Techniques,BSSE-F23,Hafiz M Anas Ali,3,0
+SE498L,Final Year Project II Lab,BSSE-F23,FYP Supervisor (BSSE-F23),0,1
+CS325,Operating Systems,BSSE-F24,Saqib Imran,2,0
+CS325L,Operating Systems Lab,BSSE-F24,Saqib Imran,0,1
+CS332,Design & Analysis of Algorithms,BSSE-F24,Dr. Ayesha Afzal,3,0
+CS332T,DAA Tutorial,BSSE-F24,Dr. Ayesha Afzal,1,0
+EL271,Expository Writing,BSSE-F24,Dr. Arfan Lodhi,3,0
+SE321,Software Construction and Development,BSSE-F24,Hafiz M Anas Ali,2,0
+SE321L,Software Construction and Development Lab,BSSE-F24,Hafiz M Anas Ali,0,1
+SE323,Mobile Application Development,BSSE-F24,Rashaf Jamil,2,0
+SE323L,Mobile Application Development Lab,BSSE-F24,Hamza Khuram,0,1
+SE343,Software Quality Engineering,BSSE-F24,Ubaid bin Zafar,2,0
+SE343L,Software Quality Engineering Lab,BSSE-F24,Ubaid bin Zafar,0,1
+CS216,Data Structures,BSSE-F25,Syed Burhan,3,0
+CS216L,Data Structures Lab,BSSE-F25,Syed Burhan,0,1
+CS226,Computer Organization & Assembly Language,BSSE-F25,Saqib Imran,2,0
+CS226L,Computer Organization & Assembly Language Lab,BSSE-F25,Saqib Imran,0,1
+FQ101,Fehm-e-Quran II,BSSE-F25,Muhammad Abbas,3,0
+MA110,Calculus and Analytical Geometry,BSSE-F25,Ali Majeed,3,0
+MA301,Probability and Statistics,BSSE-F25,Dr. Ammara Omer,3,0
+SE200,Software Requirement Engineering,BSSE-F25,Ubaid bin Zafar,2,0
+SE200L,Software Requirement Engineering Lab,BSSE-F25,Ubaid bin Zafar,0,1
+CS111,Programming Fundamentals,BSSE-F26,Dr. Kaleem Razzaq Malik,3,0
+CS111L,Programming Fundamentals Lab,BSSE-F26,Hamza Khuram,0,1
+CS181,Applications of Information and Communication Technologies,BSSE-F26,Ubaid bin Zafar,2,0
+CS181L,Applications of Information and Communication Technologies Lab,BSSE-F26,Hafiz M Anas Ali,0,1
+EL170,Functional English,BSSE-F26,Zafrah Khan,3,0
+HU115,Pakistan Studies,BSSE-F26,Dr. Saima Bashir,2,0
+HU124,Islamic Studies & Ethics,BSSE-F26,Dr. Hafiz Sharif,2,0
+MA114,Foundational Mathematics,BSSE-F26,Aoun Muhammad,3,0
+PH111,Applied Physics,BSSE-F26,Fawad ul Haq,2,0
+PH111L,Applied Physics Lab,BSSE-F26,Syed Usman Faheem,0,1
+AF142,Financial Accounting,BSCYS-F23,Dr. Allah Dita,3,0
+CS332,Design & Analysis of Algorithms,BSCYS-F23,Dr. Ayesha Afzal,3,0
+CS332T,DAA Tutorial,BSCYS-F23,Dr. Ayesha Afzal,1,0
+CY212,Cryptography,BSCYS-F23,Muhammad Azam,2,0
+CY212L,Cryptography Lab,BSCYS-F23,Muhammad Azam,0,1
+CY331,Wireless Network Security,BSCYS-F23,Dr. Syed Awais,2,0
+CY331L,Wireless Network Security Lab,BSCYS-F23,Dr. Syed Awais,0,1
+CY492L,Final Year Project II Lab,BSCYS-F23,FYP Supervisor (BSCYS-F23),0,2
+MA301,Probability and Statistics,BSCYS-F23,Dr. Zubair Akbar,3,0
+CS344,Artificial Intelligence,BSCYS-F24-A,Fatima Yousaf,2,0
+CS344L,Artificial Intelligence Lab,BSCYS-F24-A,Sir Asadullah,0,1
+CS426,Parallel and Distributed Computing,BSCYS-F24-A,Babar Ahmad,2,0
+CS426L,Parallel and Distributed Computing Lab,BSCYS-F24-A,Babar Ahmad,0,1
+CY220,Reverse Engineering and Vulnerability Assessment,BSCYS-F24-A,Muhammad Azam,2,0
+CY220L,Reverse Engineering and Vulnerability Assessment Lab,BSCYS-F24-A,Muhammad Azam,0,1
+CY334,Digital Forensics,BSCYS-F24-A,Naveed Naeem Abbas,2,0
+CY334L,Digital Forensics Lab,BSCYS-F24-A,Naveed Naeem Abbas,0,1
+EL271,Expository Writing,BSCYS-F24-A,Mr. Muhammad Sami,3,0
+HU411,Civics and Community Engagement,BSCYS-F24-A,Dr. Saima Naz,2,0
+CS344,Artificial Intelligence,BSCYS-F24-B,Abdul Monim Tariq Lodhi,2,0
+CS344L,Artificial Intelligence Lab,BSCYS-F24-B,Abdul Monim Tariq Lodhi,0,1
+CS426,Parallel and Distributed Computing,BSCYS-F24-B,Babar Ahmad,2,0
+CS426L,Parallel and Distributed Computing Lab,BSCYS-F24-B,Babar Ahmad,0,1
+CY220,Reverse Engineering and Vulnerability Assessment,BSCYS-F24-B,Dr. Syed Awais,2,0
+CY220L,Reverse Engineering and Vulnerability Assessment Lab,BSCYS-F24-B,Dr. Syed Awais,0,1
+CY334,Digital Forensics,BSCYS-F24-B,Naveed Naeem Abbas,2,0
+CY334L,Digital Forensics Lab,BSCYS-F24-B,Naveed Naeem Abbas,0,1
+EL271,Expository Writing,BSCYS-F24-B,Dr. Arfan Lodhi,3,0
+HU411,Civics and Community Engagement,BSCYS-F24-B,Dr. Saima Naz,2,0
+CS216,Data Structures,BSCYS-F25-A,Atta ur Rehman,3,0
+CS216L,Data Structures Lab,BSCYS-F25-A,Atta ur Rehman,0,1
+CS226,Computer Organization & Assembly Language,BSCYS-F25-A,Anum Aftab,2,0
+CS226L,Computer Organization & Assembly Language Lab,BSCYS-F25-A,Anum Aftab,0,1
+CS260,Computer Networks,BSCYS-F25-A,Mughees Ahmad,2,0
+CS260L,Computer Networks Lab,BSCYS-F25-A,Mughees Ahmad,0,1
+CY103,Information Assurance,BSCYS-F25-A,M. Zubair,3,0
+FQ101,Fehm-e-Quran II,BSCYS-F25-A,Zain ul Abidin,3,0
+MA110,Calculus and Analytical Geometry,BSCYS-F25-A,Aoun Muhammad,3,0
+CS216,Data Structures,BSCYS-F25-B,Atta ur Rehman,3,0
+CS216L,Data Structures Lab,BSCYS-F25-B,Atta ur Rehman,0,1
+CS226,Computer Organization & Assembly Language,BSCYS-F25-B,Anum Aftab,2,0
+CS226L,Computer Organization & Assembly Language Lab,BSCYS-F25-B,Anum Aftab,0,1
+CS260,Computer Networks,BSCYS-F25-B,Abdul Qadeer,2,0
+CS260L,Computer Networks Lab,BSCYS-F25-B,Abdul Qadeer,0,1
+CY103,Information Assurance,BSCYS-F25-B,M. Zubair,3,0
+FQ101,Fehm-e-Quran II,BSCYS-F25-B,Dr. Hafiz Sharif,3,0
+MA110,Calculus and Analytical Geometry,BSCYS-F25-B,Ali Majeed,3,0
+CS111,Programming Fundamentals,BSCYS-F26-A,Moiz ur Rahman,3,0
+CS111L,Programming Fundamentals Lab,BSCYS-F26-A,Moiz ur Rahman,0,1
+CS181,Applications of Information and Communication Technologies,BSCYS-F26-A,M. Zubair,2,0
+CS181L,Applications of Information and Communication Technologies Lab,BSCYS-F26-A,M. Zubair,0,1
+CY104,Introduction to Cyber Security,BSCYS-F26-A,Naveed Naeem Abbas,2,0
+CY104L,Introduction to Cyber Security Lab,BSCYS-F26-A,Hamza Khuram,0,1
+EL170,Functional English,BSCYS-F26-A,Mr. Muhammad Sami,3,0
+FQ100,Fehm-e-Quran,BSCYS-F26-A,Dr. Hafiz Sharif,3,0
+MA114,Foundational Mathematics,BSCYS-F26-A,Hafiz M. Usman,3,0
+MA216,Discrete Structures,BSCYS-F26-A,Fazle Hannan,3,0
+CS111,Programming Fundamentals,BSCYS-F26-B,Moiz ur Rahman,3,0
+CS111L,Programming Fundamentals Lab,BSCYS-F26-B,Moiz ur Rahman,0,1
+CS181,Applications of Information and Communication Technologies,BSCYS-F26-B,Atta ur Rehman,2,0
+CS181L,Applications of Information and Communication Technologies Lab,BSCYS-F26-B,Abdul Qadeer,0,1
+CY104,Introduction to Cyber Security,BSCYS-F26-B,Muhammad Azam,2,0
+CY104L,Introduction to Cyber Security Lab,BSCYS-F26-B,Mam Mahnoor,0,1
+EL170,Functional English,BSCYS-F26-B,Sehrish Ali,3,0
+FQ100,Fehm-e-Quran,BSCYS-F26-B,Dr. Hafiz Sharif,3,0
+MA114,Foundational Mathematics,BSCYS-F26-B,Hafiz M. Usman,3,0
+MA216,Discrete Structures,BSCYS-F26-B,Fazle Hannan,3,0
+AI232,Introduction to Artificial Intelligence,BSAI-F25,Dr. Muhammad Mateen,2,0
+AI232L,Introduction to Artificial Intelligence Lab,BSAI-F25,Mam Mahnoor,0,1
+CS216,Data Structures,BSAI-F25,Faiz Rasool,3,0
+CS216L,Data Structures Lab,BSAI-F25,Faiz Rasool,0,1
+CS226,Computer Organization & Assembly Language,BSAI-F25,Dr Ahmad Naeem,2,0
+CS226L,Computer Organization & Assembly Language Lab,BSAI-F25,Dr Ahmad Naeem,0,1
+FQ101,Fehm-e-Quran II,BSAI-F25,Hafiz Usman Bashir,3,0
+MA110,Calculus and Analytical Geometry,BSAI-F25,Hafiz M. Usman,3,0
+MA301,Probability and Statistics,BSAI-F25,Dr. Ammara Omer,3,0
+CS111,Programming Fundamentals,BSAI-F26,Dr. Muhammad Mateen,3,0
+CS111L,Programming Fundamentals Lab,BSAI-F26,Dr. Muhammad Mateen,0,1
+CS181,Applications of Information and Communication Technologies,BSAI-F26,Hafiz Mueez,2,0
+CS181L,Applications of Information and Communication Technologies Lab,BSAI-F26,Hafiz Mueez,0,1
+EL170,Functional English,BSAI-F26,Dr. Arfan Lodhi,3,0
+HU115,Pakistan Studies,BSAI-F26,Dr. Saima Naz,2,0
+HU124,Islamic Studies & Ethics,BSAI-F26,Hafiz Usman Bashir,2,0
+MA114,Foundational Mathematics,BSAI-F26,Ali Majeed,3,0
+PH111,Applied Physics,BSAI-F26,Syed Usman Faheem,2,0
+PH111L,Applied Physics Lab,BSAI-F26,Syed Usman Faheem,0,1
+AI232,Introduction to Artificial Intelligence,BSDS-F25,Dr. Muhammad Mateen,2,0
+AI232L,Introduction to Artificial Intelligence Lab,BSDS-F25,Mam Mahnoor,0,1
+CS216,Data Structures,BSDS-F25,Abdul Monim Tariq Lodhi,3,0
+CS216L,Data Structures Lab,BSDS-F25,Abdul Monim Tariq Lodhi,0,1
+CS226,Computer Organization & Assembly Language,BSDS-F25,Dr Ahmad Naeem,2,0
+CS226L,Computer Organization & Assembly Language Lab,BSDS-F25,Dr Ahmad Naeem,0,1
+FQ101,Fehm-e-Quran II,BSDS-F25,Hafiz Usman Bashir,3,0
+MA110,Calculus and Analytical Geometry,BSDS-F25,Dr. Abdul Rauf,3,0
+MA301,Probability and Statistics,BSDS-F25,Dr. Zubair Akbar,3,0
+CS111,Programming Fundamentals,BSDS-F26,Hafiz Mueez,3,0
+CS111L,Programming Fundamentals Lab,BSDS-F26,Hafiz Mueez,0,1
+CS181,Applications of Information and Communication Technologies,BSDS-F26,Abdul Monim Tariq Lodhi,2,0
+CS181L,Applications of Information and Communication Technologies Lab,BSDS-F26,Hamza Khuram,0,1
+EL170,Functional English,BSDS-F26,Sehrish Ali,3,0
+HU115,Pakistan Studies,BSDS-F26,Dr. Saima Bashir,2,0
+HU124,Islamic Studies & Ethics,BSDS-F26,Muhammad Abbas,2,0
+MA114,Foundational Mathematics,BSDS-F26,Aoun Muhammad,3,0
+PH111,Applied Physics,BSDS-F26,Fawad ul Haq,2,0
+PH111L,Applied Physics Lab,BSDS-F26,Fawad ul Haq,0,1
+C110,Introduction to Cyber Forensics and Security,BSCFS-F26,Muhammad Fuzail,2,0
+C110L,Introduction to Cyber Forensics and Security Lab,BSCFS-F26,Mam Mahnoor,0,1
+CS111,Programming Fundamentals,BSCFS-F26,Hafiz Mueez,3,0
+CS111L,Programming Fundamentals Lab,BSCFS-F26,Hafiz Mueez,0,1
+CS181,Applications of Information and Communication Technologies,BSCFS-F26,Abdul Monim Tariq Lodhi,2,0
+CS181L,Applications of Information and Communication Technologies Lab,BSCFS-F26,Hamza Khuram,0,1
+EL170,Functional English,BSCFS-F26,Sehrish Ali,3,0
+HU124,Islamic Studies & Ethics,BSCFS-F26,Hafiz Usman Bashir,2,0
+MA114,Foundational Mathematics,BSCFS-F26,Aoun Muhammad,3,0
+MA216,Discrete Structures,BSCFS-F26,Mam Atka,3,0
+CS216,Data Structures,BSMATH-F24,Dr Ahmad Naeem,2,0
+CS216L,Data Structures Lab,BSMATH-F24,Hafiz Mueez,0,1
+CY103,Information Assurance,BSMATH-F24,M. Zubair,3,0
+HU115,Pakistan Studies,BSMATH-F24,Dr. Saima Bashir,2,0
+MATH-FOR,Fundamentals of Operations Research,BSMATH-F24,Muhammad Ishtiaq,3,0
+MATH-GT,Group Theory,BSMATH-F24,Dr. Abdul Rauf,3,0
+MATH-MC,Multivariable Calculus,BSMATH-F24,Muhammad Ishtiaq,3,0
+MATH-MSI1,Mathematical Statistics-I,BSMATH-F24,Dr. Zubair Akbar,3,0
+EL170,Functional English,BSCMDA-F25,Zafrah Khan,3,0
+MATH-CA,Complex Analysis,BSCMDA-F25,Muhammad Ishtiaq,3,0
+MATH-MC,Multivariable Calculus,BSCMDA-F25,Muhammad Ishtiaq,3,0
+MATH-MSI1,Mathematical Statistics-I,BSCMDA-F25,Dr. Zubair Akbar,3,0
+MATH-ODE,Ordinary Differential Equations,BSCMDA-F25,Ali Majeed,3,0
+CS111,Programming Fundamentals,BSCMDA-S26,Hafiz Mueez,3,0
+CS111L,Programming Fundamentals Lab,BSCMDA-S26,Hafiz Mueez,0,1
+EL170,Functional English,BSCMDA-S26,Sehrish Ali,3,0
+FQ101,Fehm-e-Quran II,BSCMDA-S26,Hafiz Usman Bashir,3,0
+MA201,Linear Algebra,BSCMDA-S26,Dr. Asma Khalid,3,0
+MATH-CA,Complex Analysis,BSCMDA-S26,Muhammad Ishtiaq,3,0
+MATH-MC,Multivariable Calculus,BSCMDA-S26,Muhammad Ishtiaq,3,0
+MATH-ODE,Ordinary Differential Equations,BSCMDA-S26,Ali Majeed,3,0
+BA152,Introduction to Management,BSCMDA-F26,Farooq Khan,2,0
+CS181,Applications of Information and Communication Technologies,BSCMDA-F26,Abdul Monim Tariq Lodhi,2,0
+CS181L,Applications of Information and Communication Technologies Lab,BSCMDA-F26,Hamza Khuram,0,1
+EL170,Functional English,BSCMDA-F26,Sehrish Ali,3,0
+FQ100,Fehm-e-Quran,BSCMDA-F26,Muhammad Abbas,3,0
+HU115,Pakistan Studies,BSCMDA-F26,Dr. Saima Bashir,2,0
+HU411,Civics and Community Engagement,BSCMDA-F26,Civics Instructor (BSCMDA-F26),2,0
+MA114,Foundational Mathematics,BSCMDA-F26,Aoun Muhammad,3,0
+MATH-DS,Discrete Structure,BSCMDA-F26,Dr. Asma Khalid,3,0
